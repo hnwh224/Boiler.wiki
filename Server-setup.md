@@ -1,9 +1,9 @@
-### You can download boiler here
+### Download
 https://modrinth.com/plugin/boiler
 
-### To run boiler you will need the following dependencies
+### Dependencie plugins
 * MapEngine (https://modrinth.com/plugin/mapengine)
 * MapEngine Media Extension (https://modrinth.com/plugin/mapengine-mediaext)
 
-### Following plugins are optional
+### Optional plugins
 * Simple Voice Chat (https://modrinth.com/plugin/simple-voice-chat)
