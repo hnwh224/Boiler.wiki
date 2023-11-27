@@ -6,4 +6,4 @@ To run boiler you will need the following dependencies:
 * MapEngine Media Extension (https://modrinth.com/plugin/mapengine-mediaext)
 
 Following plugins are optional
-* https://modrinth.com/plugin/simple-voice-chat (https://modrinth.com/plugin/simple-voice-chat)
+* Simple Voice Chat (https://modrinth.com/plugin/simple-voice-chat)
