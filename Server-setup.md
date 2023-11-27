@@ -1,4 +1,4 @@
-## You can download boiler here
+### You can download boiler here
 https://modrinth.com/plugin/boiler
 
 ### To run boiler you will need the following dependencies:
